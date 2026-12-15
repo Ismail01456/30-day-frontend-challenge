@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>STUDENT REGISTRATION FORM</h1>
+    <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+            <legend>Student details</legend>
+         <p>
+            <label for="fullname">Full name</label>:
+            <input type="text" name="fullname" id="fullname" required placeholder="Full name">
+         </p>
+         <p>
+            <label for="fullname">Email</label>:
+            <input type="tel" name="email" id="email" required placeholder="Email">
+         </p>
+         <p>
+            <label for="password">Password</label>:
+            <input type="password" name="password" id="password" required placeholder="Password">
+         </p>
+         <p>
+            <label for="DOB">Date of birth</label>:
+            <input type="date" name="DOB" id="DOB" required placeholder="Date of birth">
+         </p>
+         
+         <p>Gender:
+            <label for="gender">Male</label>
+            <input type="radio" name="gender" id="gender" required>
+
+            <label for="gender">Female</label>
+            <input type="radio" name="gender" id="gender">
+         </p>
+         <P>Course:
+            <select name="course" required>
+               <option value="" selected disabled>Select Course</option>
+               <option value="html">HTML</option>
+               <option value="CSS">CSS</option>
+               <option value="JavaScript">JavaScript</option>
+            </select>
+         </P>
+         <p required="">Interest:
+            <label for="Interest">
+               <input type="checkbox" name="Interest" value="java">
+               Java
+            </label>
+            
+            <label for="interest">
+               <input type="checkbox" name="Interest" value="python">
+               Python
+            </label>
+
+            <label for="interest">
+               <input type="checkbox" name="Interest" value="c++">
+               C++
+            </label>
+
+            <label for="interest">
+               <input type="checkbox" name="Interest" value="swift">
+               swift
+            </label>
+
+            <label for="interest">
+               <input type="checkbox" name="Interest" value="php">
+               Php
+            </label> 
+         </p>
+         <p><label for="message">Your Message</label>:</p>
+            <textarea 
+               name="message" 
+               id="message" 
+               rows="10" 
+               cols="40" 
+               placeholder="Write your message here." 
+               required></textarea>
+        </fieldset><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+    
+</body>
+</html>
